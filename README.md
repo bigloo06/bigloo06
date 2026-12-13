@@ -1,4 +1,5 @@
 ## Hi, I'm Kian 👋
+I'm in my third year of an Honours Bachelor's degree of Computer Science at York University.
 
 <!--
 **bigloo06/bigloo06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,16 +16,16 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 ### I am currently working on...
-- A GBA-inspired story-based RPG 
-- Third year of a Honours Bachelor's degree of Computer Science at York University
+- A GBA-inspired story-based RPG.
+- Third year of Computer Science at York University.
 
 ### I've built...
-* **[NowPlaying](https://github.com/bigloo06/SpotifyNowPlaying) - A desktop widget meant to work alongside Spotify. It constantly shows as an overlay that shows the song being currently listened to, allowing for basic controls like pausing and skipping
-* **[DailyDiary](https://github.com/bigloo06/DailyDiary) - A small application meant for writing diary entires. The design is very user-friendly and allows for creation, deletion, and editing of entries.
+* **[NowPlaying]**(https://github.com/bigloo06/SpotifyNowPlaying) - A desktop widget meant to work alongside Spotify. It constantly shows as an overlay that shows the song being currently listened to, allowing for basic controls like pausing and skipping
+* **[DailyDiary]**(https://github.com/bigloo06/DailyDiary) - A small application meant for writing diary entires. The design is very user-friendly and allows for creation, deletion, and editing of entries.
 
 ### I use...
 **Languages:** Object-Oriented Programming, Java, C, C++, C#, Python, Bash, Assembly (RISC-V), JavaScript, SQL, Rust
 **Developer Tools:** Eclipse, Visual Studio, Unix, Git, Unity, JUnit, Oracle, Excel, HTML, Tkinter, Postgres.
 
 ### Reach me at...
-* **[email](mailto:kianbigloo@gmail.com)
+* **[email]**(mailto:kianbigloo@gmail.com)
